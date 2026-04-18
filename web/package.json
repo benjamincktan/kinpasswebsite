@@ -1,0 +1,32 @@
+{
+  "name": "@kinpass/web",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3003",
+    "build": "next build",
+    "start": "next start --port 3003",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test src/lib"
+  },
+  "dependencies": {
+    "@kinpass/config": "workspace:*",
+    "@kinpass/ui": "workspace:*",
+    "gsap": "^3.12.7",
+    "lucide-react": "^0.577.0",
+    "next": "^15",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^8",
+    "eslint-config-next": "^15",
+    "typescript": "^5.9",
+    "tailwindcss": "^4",
+    "@tailwindcss/postcss": "^4"
+  }
+}

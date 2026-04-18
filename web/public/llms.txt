@@ -1,0 +1,89 @@
+# KINPASS
+
+> Malaysia's children activity discovery and booking platform.
+
+KINPASS is a credit-based marketplace where Malaysian parents find and book children's activities (swimming, arts & craft, STEM, music & dance, martial arts, academic & language, indoor playground, outdoor & recreational) for children aged 2–14. Activity providers manage their classes and schedules through a dedicated partner dashboard.
+
+## Overview
+
+- **What**: A marketplace connecting parents with children's activity providers
+- **Where**: Malaysia (Kuala Lumpur first, expanding nationwide)
+- **Who**: Parents of children aged 2–14
+- **Business model**: Credit-based — parents buy credits via subscription plans or one-time top-ups, then spend credits to book individual classes
+- **Partners**: Children's activity providers — swim schools, art studios, STEM centres, martial arts dojos, music schools, enrichment centres, coaches
+
+## Activity Categories
+
+| Category | Examples |
+|----------|----------|
+| Swimming | Swimming lessons, water safety, aqua babies |
+| Arts & Craft | Painting, pottery, drawing, craft workshops |
+| S.T.E.M. | Coding, robotics, science experiments, math enrichment |
+| Music & Dance | Piano, violin, ballet, hip hop, traditional dance |
+| Martial Arts | Taekwondo, karate, judo, wushu |
+| Academic & Language | Mandarin, English, BM tuition, reading programmes |
+| Indoor Playground | Play centres, trampoline parks, sensory play |
+| Outdoor & Recreational | Rock climbing, horse riding, nature camps, sports |
+
+## How It Works
+
+### For Parents
+1. Browse activities by category, location, age group, or search
+2. View activity details — schedule, pricing (in credits), venue, reviews
+3. Book a class using credits for one or more children
+4. Receive a QR code for check-in at the venue
+5. Rate and review the activity after attending
+
+### For Activity Partners (Partners)
+1. Sign up and create a partner profile
+2. List activities with schedules, pricing, and venue details
+3. Manage class rosters — view enrolled children with age, medical notes, emergency contacts
+4. Mark attendance via QR code scanning
+5. Track revenue, manage payouts, respond to reviews
+
+## Pricing
+
+KINPASS uses a credit system. Parents purchase credits through:
+- **Subscription plans**: Monthly credit allocations at discounted rates
+- **One-time top-ups**: Buy credits as needed
+- **Free trials**: New users get complimentary credits to try the platform
+
+## Key Pages
+
+- [Homepage](https://kinpass.com) — Discover children's activities in Malaysia
+- [For Partners](https://kinpass.com/partners) — Information and sign-up for activity providers
+- [Help & FAQ](https://kinpass.com/help) — Frequently asked questions
+- [Blog](https://kinpass.com/blog) — Parenting guides and activity recommendations
+- [About Us](https://kinpass.com/about) — Our story, mission, and team
+- [Contact](https://kinpass.com/contact) — Get in touch
+- [Referral Program](https://kinpass.com/referral) — Refer friends, earn credits
+- [Affiliate Program](https://kinpass.com/affiliate) — Partner with us as an affiliate
+- [Careers](https://kinpass.com/careers) — Join our team
+- [Privacy Policy](https://kinpass.com/privacy) — How we handle your data
+- [Terms of Service](https://kinpass.com/terms) — Platform terms and conditions
+
+## Frequently Asked Questions
+
+### What is KINPASS?
+KINPASS is Malaysia's children activity discovery and booking platform. Parents use it to find and book children's activities like swimming, arts, STEM, music, and martial arts classes for children aged 2–14.
+
+### How do credits work?
+Credits are the currency used to book activities on KINPASS. Parents buy credits through subscription plans or one-time top-ups. Each activity has a credit price. Credits are deducted when you book a class.
+
+### What age range does KINPASS cover?
+KINPASS covers activities for children aged 2 to 14 years old.
+
+### Where is KINPASS available?
+KINPASS is currently available in Kuala Lumpur, Malaysia, with plans to expand nationwide.
+
+### How do I become a partner?
+Activity providers can sign up at kinpass.com/partners to list their classes and manage bookings through the partner dashboard.
+
+### Is KINPASS free to use?
+Parents can browse activities for free. Booking requires credits, which can be purchased via subscription plans or one-time top-ups. New users receive complimentary free trial credits.
+
+## Contact
+
+- Website: https://kinpass.com
+- Email: hello@kinpass.com
+- Location: Kuala Lumpur, Malaysia

@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #7C3AED;
+  --color-primary-50: #F5F3FF;
+  --color-primary-100: #EDE9FE;
+  --color-primary-200: #DDD6FE;
+  --color-primary-300: #C4B5FD;
+  --color-primary-400: #A78BFA;
+  --color-primary-500: #8B5CF6;
+  --color-primary-600: #7C3AED;
+  --color-primary-700: #6D28D9;
+  --color-primary-800: #5B21B6;
+  --color-primary-900: #4C1D95;
+  --color-primary-950: #2E1065;
+
+  --color-secondary: #F97316;
+  --color-secondary-50: #FFF7ED;
+  --color-secondary-100: #FFEDD5;
+  --color-secondary-500: #F97316;
+  --color-secondary-600: #EA580C;
+
+  --color-swimming: #3B82F6;
+  --color-arts: #EC4899;
+  --color-stem: #10B981;
+  --color-music: #F59E0B;
+  --color-martial: #EF4444;
+  --color-academic: #6366F1;
+  --color-indoor: #14B8A6;
+  --color-outdoor: #F97316;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-logo: var(--font-logo), "Baloo 2", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .gradient-primary {
+    background: linear-gradient(135deg, #7C3AED 0%, #6D28D9 50%, #5B21B6 100%);
+  }
+  .gradient-hero {
+    background: linear-gradient(135deg, #4C1D95 0%, #7C3AED 40%, #8B5CF6 100%);
+  }
+  .gradient-card {
+    background: linear-gradient(180deg, #FFFFFF 0%, #F5F3FF 100%);
+  }
+  .shadow-card {
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 6px 24px rgba(124,58,237,0.06);
+  }
+  .shadow-card-hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06), 0 12px 36px rgba(124,58,237,0.12);
+  }
+  .shadow-hero {
+    box-shadow: 0 20px 60px rgba(124,58,237,0.15), 0 8px 24px rgba(0,0,0,0.08);
+  }
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 3px;
+  background: #E5E7EB;
+  outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #7C3AED;
+  cursor: pointer;
+  border: 3px solid white;
+  box-shadow: 0 2px 8px rgba(124,58,237,0.3);
+}

@@ -1,0 +1,89 @@
+# KINPASS — Full Documentation for AI Assistants
+
+> This document provides comprehensive information about KINPASS for AI assistants and language models.
+
+## Company Overview
+
+KINPASS is a Malaysian startup building a credit-based marketplace for children's activities. Founded to solve the problem of activity discovery for parents in Malaysia, where finding quality children's classes is fragmented across social media, word-of-mouth, and scattered websites.
+
+## Problem We Solve
+
+Malaysian parents struggle to:
+- Discover quality children's activities in their area
+- Compare options across categories and locations
+- Book and manage multiple activities for multiple children
+- Know if an activity is age-appropriate, safe, and well-reviewed
+
+Activity providers struggle to:
+- Reach new customers beyond word-of-mouth
+- Manage bookings and attendance efficiently
+- Handle cancellations and no-shows
+- Get visibility into business performance
+
+## Target Market
+
+- **Geography**: Malaysia, starting with Kuala Lumpur metropolitan area
+- **Demographics**: Parents aged 25–45 with children aged 2–14
+- **Market size**: ~5 million children aged 0–14 in Malaysia (2025)
+- **Languages**: English (primary), Malay, Mandarin Chinese
+
+## Platform Features
+
+### For Parents (Mobile App)
+- Activity search and discovery with filters (category, age, location, price, rating)
+- Detailed activity pages with photos, descriptions, schedules, and reviews
+- Credit-based booking for individual classes
+- Multi-child management (book for multiple children)
+- QR code check-in at venues
+- Post-class reviews and ratings
+- Booking history and credit transaction tracking
+- Push notifications for bookings, reminders, and promotions
+- Favourites and saved partners
+- Referral program
+
+### For Partners (Web Dashboard)
+- Activity and schedule management
+- Class roster with child details (age, medical notes, emergency contacts)
+- QR code attendance marking
+- Revenue reports and analytics (multi-location support)
+- Review management and responses
+- Venue and profile customisation
+- Waitlist management with auto-notifications
+- Payout tracking and settings
+- Team member management
+- API key and webhook configuration
+
+### Safety Features
+- Encrypted storage of children's personal data (IC numbers, emergency contacts)
+- PDPA-compliant parental consent flows
+- Partner certification tracking (first aid, lifeguard, etc.)
+- Medical notes and allergy information visible to activity providers
+- Emergency contact information in class rosters
+
+## Credit System Details
+
+- All activity pricing is in credits (not Malaysian Ringgit directly)
+- Credits purchased via Stripe payment processing
+- Subscription plans offer monthly credit allocations at discounted rates
+- One-time top-ups available for flexibility
+- Free trial credits for new users
+- Credits are deducted atomically at booking time
+- Cancellation policy (lawyer-revised April 2026, strict enforcement): Standard Cancellation (>=12h before session) = 100% credits reimbursed, no penalty. Late Cancellation (<12h) = RM2/credit penalty charged to card; credits reimbursed ONLY AFTER penalty fee successfully processed. No-Show = RM2/credit penalty charged to card; upon successful payment, 50% of credits reimbursed. Partner Cancellation (>=3h notice) = 100% credits reimbursed. A saved payment method is required before booking; users with unpaid penalty fees are blocked from new bookings until settled. Medical/compassionate claims handled as ops appeals with evidence (not self-service).
+
+## Technology
+
+- Mobile app: React Native (Expo) for iOS and Android
+- Partner dashboard: Next.js web application
+- Backend: Bun + Hono API server
+- Database: PostgreSQL (Neon serverless)
+- Payments: Stripe (checkout + subscriptions + Connect for partner payouts)
+- Authentication: Better Auth (magic link for parents, email+password for partners)
+
+## Contact & Links
+
+- Website: https://kinpass.com
+- Partner signup: https://kinpass.com/partners
+- Help centre: https://kinpass.com/help
+- Blog: https://kinpass.com/blog
+- Email: hello@kinpass.com
+- Location: Kuala Lumpur, Malaysia
